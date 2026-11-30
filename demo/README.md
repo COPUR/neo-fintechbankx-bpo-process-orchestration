@@ -15,7 +15,7 @@ tests use. Dev and production use the pinned chart in `deploy/camunda-platform/`
 
 ## Run
 
-Needs Docker, kubectl, a JDK 23 for `./gradlew`, openssl, and either kind (default) or a local cluster.
+Needs Docker, kubectl, a JDK 26 for `./gradlew`, openssl, and either kind (default) or a local cluster.
 
 ```sh
 demo/up.sh                           # creates or reuses the kind cluster "bpo-demo"

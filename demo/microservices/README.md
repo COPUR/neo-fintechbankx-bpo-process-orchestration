@@ -46,7 +46,7 @@ Known demo shortcuts:
 
 1. Start Docker Desktop. Under Settings › Kubernetes, enable Kubernetes. Under Settings › Resources, give Docker at
    least 6 CPUs and 12 GB of memory.
-2. Install the tools: `brew install kubectl helm openssl`. A JDK 23 is needed for `./gradlew` and `keytool`.
+2. Install the tools: `brew install kubectl helm openssl`. A JDK 26 is needed for `./gradlew` and `keytool`.
 3. From the repo root, run:
 
    ```sh
