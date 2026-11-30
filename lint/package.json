@@ -13,7 +13,7 @@
     "bpmnlint-plugin-camunda-compat": "2.63.0",
     "bpmnlint-plugin-fbx": "file:./plugin",
     "dmn-moddle": "12.2.1",
-    "js-yaml": "4.1.0",
+    "js-yaml": "4.3.2",
     "zeebe-bpmn-moddle": "2.0.0"
   }
 }
