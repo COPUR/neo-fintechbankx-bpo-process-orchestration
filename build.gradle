@@ -11,7 +11,7 @@ description = 'bpo - Camunda 8.10 process orchestration - FinTechBankX'
 ext {
     springBootVersion = '4.1.1'
     camundaVersion = '8.10.4'
-    archunitVersion = '1.4.1'
+    archunitVersion = '1.5.1'
 }
 
 allprojects {
